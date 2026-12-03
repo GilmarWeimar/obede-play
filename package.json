@@ -1,0 +1,17 @@
+{
+  "name": "obedeplay",
+  "version": "1.0.0",
+  "description": "ObedePlay: aplicativo desktop para salvar vídeos em MP4 e áudio em MP3.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron .",
+    "check": "node --check src/main.js && node --check src/preload.js && node --check src/services/downloader.js && node --check src/renderer/app.js"
+  },
+  "dependencies": {
+    "ffmpeg-static": "^5.2.0"
+  },
+  "devDependencies": {
+    "electron": "^37.2.3"
+  }
+}

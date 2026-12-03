@@ -1,0 +1,15 @@
+:root{--bg:#041326;--panel:#0a2544;--line:#244b71;--text:#f5f8fc;--muted:#a8bfd5;--purple:#2164aa;--pink:#d5aa54;--green:#66d7b0}
+body{background:radial-gradient(circle at 50% 5%,#103e71 0%,#061b35 40%,#041326 85%)}
+.glow-one{background:#2164aa}.glow-two{background:#c49a45;opacity:.1}
+.topbar,footer{border-color:#244b71}
+.brand span,.eyebrow,.video-copy small,.folder-button span,.folder-button em,.steps span{color:#e4bb68}
+.brand-icon,.download-button,.progress-track div{background:linear-gradient(110deg,#116db4,#073d78)}
+.brand-icon{color:#f1ce85}
+.hero h1 em{background:linear-gradient(90deg,#7dc7f2,#e4bb68);-webkit-background-clip:text}
+.card{background:linear-gradient(145deg,rgba(11,39,72,.98),rgba(5,24,47,.98));box-shadow:0 26px 90px rgba(0,8,24,.5)}
+.input-wrap input,.select-wrap select,.folder-button,.format-switch{background:#061a32;border-color:#315576}
+.input-wrap input:focus{border-color:#d5aa54;box-shadow:0 0 0 3px rgba(213,170,84,.18)}
+.primary{background:#e4bb68;color:#09213e}.primary:hover{background:#f1ce85}
+.format-option.active{background:linear-gradient(120deg,#2164aa,#174d86);box-shadow:0 4px 14px rgba(4,16,40,.3)}
+.download-button{box-shadow:0 10px 30px rgba(17,109,180,.25)}
+.progress-copy strong{color:#e4bb68}.steps article{border-color:#244b71}
