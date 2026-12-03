@@ -12,6 +12,7 @@ function createWindow() {
     minHeight: 650,
     backgroundColor: '#0b0b10',
     title: 'ObedePlay',
+    icon: path.join(__dirname, '..', 'assets', 'obedeplay.ico'),
     titleBarStyle: 'hiddenInset',
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
